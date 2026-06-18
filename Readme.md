@@ -15,11 +15,11 @@
 
 ## 🧠 About Me
 
-I'm a **3rd-year Engineering student** in Cyber Security.
+I'm a **Red Teamer**.
 
-Passionate about breaking things ethically before the bad guys can. My focus spans cloud security, web application pentesting, Active Directory exploitation, and vulnerability research. I actively hunt on **HackerOne**.
+Passionate about breaking things ethically before the bad guys can. My focus spans Web application pentesting, Active Directory exploitation, and vulnerability research.
 
-> 💬 Ask me about web app pentesting, AD exploitation, cloud security, or CTF development.
+> 💬 Ask me about web app pentesting, AD exploitation.
 > ⚡ Fun fact: I enjoy breaking things ethically before the bad guys can!
 
 ---
