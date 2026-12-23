@@ -123,10 +123,13 @@ timeline
 
 ---
 
-## 📊 Research Stats
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="assets/research-stats.svg" width="640" alt="Research stats: 4 organisations acknowledged my security reports (Google, Apple, NCSC-NL, NCIIPC). 150+ machines rooted. Top 10% of 8,130 teams in HTB Cyber Apocalypse CTF 2025. 10+ CTF challenges built."/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=snehil00121&theme=github_dark" alt="GitHub contributions and activity over the last year"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=snehil00121&theme=dark&hide_border=true" alt="GitHub contribution streak"/>
 </p>
 
 ---
