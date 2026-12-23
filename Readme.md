@@ -123,14 +123,10 @@ timeline
 
 ---
 
-## 📊 GitHub Stats
+## 📊 Research Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=snehil00121&theme=dark&hide_border=true&include_all_commits=true&count_private=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=snehil00121&theme=dark&hide_border=true&layout=compact" height="165"/>
-</p>
-<p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=snehil00121&theme=dark&hide_border=true"/>
+  <img src="assets/research-stats.svg" width="640" alt="Research stats: 4 organisations acknowledged my security reports (Google, Apple, NCSC-NL, NCIIPC). 150+ machines rooted. Top 10% of 8,130 teams in HTB Cyber Apocalypse CTF 2025. 10+ CTF challenges built."/>
 </p>
 
 ---
