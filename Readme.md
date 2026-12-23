@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00FFFF&center=true&vCenter=true&width=900&lines=Hi+there!+I'm+Snehil+Shourya+%F0%9F%91%8B;Red+Teamer+%7C+Penetration+Tester;Google+%2B+Apple+Hall+of+Fame;HTB+Master+%7C+CPTS+%7C+eJPT;Breaking+things+ethically+since+day+one." alt="Snehil Shourya, red teamer and penetration tester" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00FFFF&center=true&vCenter=true&width=900&lines=Hi+there!+I'm+Snehil+Shourya+%F0%9F%91%8B;Offensive+Security+Researcher;Google+%2B+Apple+Hall+of+Fame;HTB+Master+%7C+CPTS+%7C+eJPT;Breaking+things+ethically+since+day+one." alt="Snehil Shourya, offensive security researcher" />
 </p>
 
-<h3 align="center">🛡️ Red Team &nbsp;|&nbsp; 🔐 Web &amp; API &nbsp;|&nbsp; 🏰 Active Directory &nbsp;|&nbsp; 📱 Mobile &nbsp;|&nbsp; 🏴 CTF Developer</h3>
+<h3 align="center">🔬 Security Research &nbsp;|&nbsp; 🔐 Web &amp; API &nbsp;|&nbsp; 🏰 Active Directory &nbsp;|&nbsp; 📱 Mobile &nbsp;|&nbsp; 🏴 CTF Developer</h3>
 
 <p align="center">
   <a href="https://snehil00121.github.io"><img src="https://img.shields.io/badge/Portfolio-00B8D4?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
@@ -19,9 +19,9 @@
 ```console
 0x00@void:~$ cat whoami.txt
 name      Snehil Shourya (0x00)
-role      Senior Associate, Cyber & IT Risk @ Grant Thornton Bharat LLP
+role      Offensive Security Researcher
 location  Gurgaon, India
-focus     internal + external red teaming, web/API, Active Directory, Android
+focus     vulnerability research, red teaming, web/API, Active Directory, Android
 certs     HTB CPTS, eJPT
 htb       Master (Level 62), 150+ machines rooted
 studying  B.Tech CSE, Cyber Security & Digital Forensics, VIT Bhopal (2023-2027)
@@ -42,11 +42,10 @@ Breaking things ethically before the bad guys can.
 | 🍎 | **Apple Hall of Fame** (2025, 2026) | Multiple vulnerabilities in Apple infrastructure, across two disclosure cycles |
 | 🇳🇱 | **NCSC-NL Coordinated Disclosure** (2026) | Misconfiguration in Dutch government infrastructure, remediated within 48 hours |
 | 🇮🇳 | **NCIIPC Acknowledgement** (2025) | Data leak exposing PII of 12,000+ users, acknowledged and resolved |
-| ⭐ | **Spot Award, Rising Star** (2026) | Critical finding during a client engagement at Grant Thornton Bharat |
 
 ```mermaid
 timeline
-    title From lab to red team
+    title Research timeline
     2024 : HackTheBox grind begins
          : OWASP VIT Bhopal Tech Lead
          : npm dependency confusion research
@@ -55,9 +54,6 @@ timeline
          : NCIIPC acknowledgement
     2026 : Apple Hall of Fame again
          : NCSC-NL disclosure
-         : Joined Grant Thornton Bharat
-         : Rising Star award
-         : Senior Associate
 ```
 
 ---
@@ -72,10 +68,6 @@ timeline
 | 🔑 **[JWT Analyser](https://github.com/snehil00121/JWT_ANALYSER)** | Command-line JWT header and payload decoder | Python |
 | 🏰 **AD Exploitation Lab** | Full forest compromise across a 14-machine network, mapped to MITRE ATT&CK | BloodHound, Impacket |
 | 🔐 **CVE Research** | WordPress plugin vulnerability, submitted to Patchstack | PHP, Burp Suite |
-
-### 📝 Writeups
-
-17 published on [my site](https://snehil00121.github.io/#writeups), including 10 on Active Directory: Administrator, Authority, Escape, EscapeTwo, Return, Sauna, Scrambled, Support, Timelapse and Cicada.
 
 ---
 
